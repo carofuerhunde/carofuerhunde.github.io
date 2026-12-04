@@ -1,5 +1,21 @@
 [
   {
+    "id": "17968823487085774",
+    "media_type": "VIDEO",
+    "media_product_type": "REELS",
+    "image": "/assets/images/instagram/17968823487085774.jpg",
+    "permalink": "https://www.instagram.com/reel/DghSCelt4x5/",
+    "caption": "lerne du, damit dein Hund lernen kann…",
+    "caption_preview": "lerne du, damit dein Hund lernen kann…",
+    "hashtags": [],
+    "timestamp": "2026-12-04T08:32:14+0000",
+    "posted_weekday": "Freitag",
+    "posted_hour": "09 Uhr",
+    "like_count": 1,
+    "comments_count": 0,
+    "is_video": true
+  },
+  {
     "id": "17969455602210885",
     "media_type": "VIDEO",
     "media_product_type": "REELS",
@@ -194,22 +210,6 @@
     "posted_weekday": "Montag",
     "posted_hour": "10 Uhr",
     "like_count": 6,
-    "comments_count": 0,
-    "is_video": true
-  },
-  {
-    "id": "18115196833884336",
-    "media_type": "VIDEO",
-    "media_product_type": "REELS",
-    "image": "/assets/images/instagram/18115196833884336.jpg",
-    "permalink": "https://www.instagram.com/reel/DfzES1mNXRb/",
-    "caption": "Mitmachen und teilen erwünscht",
-    "caption_preview": "Mitmachen und teilen erwünscht",
-    "hashtags": [],
-    "timestamp": "2026-11-16T09:50:31+0000",
-    "posted_weekday": "Montag",
-    "posted_hour": "10 Uhr",
-    "like_count": 10,
     "comments_count": 0,
     "is_video": true
   }
