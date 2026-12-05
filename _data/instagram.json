@@ -1,5 +1,43 @@
 [
   {
+    "id": "17932834005182239",
+    "media_type": "VIDEO",
+    "media_product_type": "REELS",
+    "image": "/assets/images/instagram/17932834005182239.jpg",
+    "permalink": "https://www.instagram.com/reel/Dgk4vC0NNTK/",
+    "caption": "Weihnachtsfeier caro Hundeschule",
+    "caption_preview": "Weihnachtsfeier caro Hundeschule",
+    "hashtags": [],
+    "timestamp": "2026-12-05T18:12:33+0000",
+    "posted_weekday": "Samstag",
+    "posted_hour": "19 Uhr",
+    "like_count": 3,
+    "comments_count": 0,
+    "is_video": true
+  },
+  {
+    "id": "17942130840123078",
+    "media_type": "VIDEO",
+    "media_product_type": "REELS",
+    "image": "/assets/images/instagram/17942130840123078.jpg",
+    "permalink": "https://www.instagram.com/reel/DgkT_lRN38b/",
+    "caption": "Welche Rolle übernimmt die Hundeschule bei der Auswahl des Hundes? \nDie Auswahl ist ein wichtiger erster Schritt auf dem gemeinsamen Weg. Dabei unterstützt die Caro Hundeschule mit fachlichem Wissen, Erfahrung und einem Blick auf die individuellen Eigenschaften und Bedürfnisse des Hundes. Denn nicht jeder Hund ist für diese besondere Aufgabe geeignet. \n\n#CaroHundeschule #PSBAssistenzhund #Assistenzhund #Assistenzhundeausbildung #Hundetraining MenschHundTeam Hundewissen DamitAllesWiederCaroWird",
+    "caption_preview": "Welche Rolle übernimmt die Hundeschule bei der Auswahl des Hundes? ",
+    "hashtags": [
+      "#CaroHundeschule",
+      "#PSBAssistenzhund",
+      "#Assistenzhund",
+      "#Assistenzhundeausbildung",
+      "#Hundetraining"
+    ],
+    "timestamp": "2026-12-05T12:47:27+0000",
+    "posted_weekday": "Samstag",
+    "posted_hour": "13 Uhr",
+    "like_count": 2,
+    "comments_count": 0,
+    "is_video": true
+  },
+  {
     "id": "17968823487085774",
     "media_type": "VIDEO",
     "media_product_type": "REELS",
@@ -178,38 +216,6 @@
     "posted_weekday": "Samstag",
     "posted_hour": "18 Uhr",
     "like_count": 8,
-    "comments_count": 0,
-    "is_video": true
-  },
-  {
-    "id": "18109300979372698",
-    "media_type": "VIDEO",
-    "media_product_type": "REELS",
-    "image": "/assets/images/instagram/18109300979372698.jpg",
-    "permalink": "https://www.instagram.com/reel/Df7kxGpt2Us/",
-    "caption": "",
-    "caption_preview": "",
-    "hashtags": [],
-    "timestamp": "2026-11-19T17:04:53+0000",
-    "posted_weekday": "Donnerstag",
-    "posted_hour": "18 Uhr",
-    "like_count": 9,
-    "comments_count": 2,
-    "is_video": true
-  },
-  {
-    "id": "18101616254094665",
-    "media_type": "VIDEO",
-    "media_product_type": "REELS",
-    "image": "/assets/images/instagram/18101616254094665.jpg",
-    "permalink": "https://www.instagram.com/reel/DfzFk3Yt88C/",
-    "caption": "",
-    "caption_preview": "",
-    "hashtags": [],
-    "timestamp": "2026-11-16T09:58:22+0000",
-    "posted_weekday": "Montag",
-    "posted_hour": "10 Uhr",
-    "like_count": 6,
     "comments_count": 0,
     "is_video": true
   }
