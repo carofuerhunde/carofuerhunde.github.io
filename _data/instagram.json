@@ -1,5 +1,21 @@
 [
   {
+    "id": "18104341454435130",
+    "media_type": "VIDEO",
+    "media_product_type": "REELS",
+    "image": "/assets/images/instagram/18104341454435130.jpg",
+    "permalink": "https://www.instagram.com/reel/Dg-zlcHNp6o/",
+    "caption": "",
+    "caption_preview": "",
+    "hashtags": [],
+    "timestamp": "2026-12-15T19:43:22+0000",
+    "posted_weekday": "Dienstag",
+    "posted_hour": "20 Uhr",
+    "like_count": 3,
+    "comments_count": 0,
+    "is_video": true
+  },
+  {
     "id": "17876034489646813",
     "media_type": "VIDEO",
     "media_product_type": "REELS",
@@ -11,7 +27,7 @@
     "timestamp": "2026-12-15T11:31:54+0000",
     "posted_weekday": "Dienstag",
     "posted_hour": "12 Uhr",
-    "like_count": 1,
+    "like_count": 2,
     "comments_count": 0,
     "is_video": true
   },
@@ -33,7 +49,7 @@
     "timestamp": "2026-12-15T08:13:48+0000",
     "posted_weekday": "Dienstag",
     "posted_hour": "09 Uhr",
-    "like_count": 2,
+    "like_count": 5,
     "comments_count": 0,
     "is_video": true
   },
@@ -191,26 +207,6 @@
     "posted_hour": "07 Uhr",
     "like_count": 5,
     "comments_count": 0,
-    "is_video": true
-  },
-  {
-    "id": "18156178681554176",
-    "media_type": "VIDEO",
-    "media_product_type": "REELS",
-    "image": "/assets/images/instagram/18156178681554176.jpg",
-    "permalink": "https://www.instagram.com/reel/DgFBwlCtoQ4/",
-    "caption": "https://michelle1603.limesurvey.net/662838?newtest=Y#damitalleswiedercarowird #assistenzhund #assistenzhundedeutschland",
-    "caption_preview": "https://michelle1603.limesurvey.net/662838?newtest=Y#damitalleswiedercarowird #assistenzhund #assistenzhundedeutschland",
-    "hashtags": [
-      "#damitalleswiedercarowird",
-      "#assistenzhund",
-      "#assistenzhundedeutschland"
-    ],
-    "timestamp": "2026-11-23T09:11:53+0000",
-    "posted_weekday": "Montag",
-    "posted_hour": "10 Uhr",
-    "like_count": 4,
-    "comments_count": 2,
     "is_video": true
   }
 ]
