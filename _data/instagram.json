@@ -1,5 +1,21 @@
 [
   {
+    "id": "17917939635564615",
+    "media_type": "VIDEO",
+    "media_product_type": "REELS",
+    "image": "/assets/images/instagram/17917939635564615.jpg",
+    "permalink": "https://www.instagram.com/reel/DhBUiRWt0uT/",
+    "caption": "",
+    "caption_preview": "",
+    "hashtags": [],
+    "timestamp": "2026-12-16T19:09:43+0000",
+    "posted_weekday": "Mittwoch",
+    "posted_hour": "20 Uhr",
+    "like_count": 1,
+    "comments_count": 0,
+    "is_video": true
+  },
+  {
     "id": "18104341454435130",
     "media_type": "VIDEO",
     "media_product_type": "REELS",
@@ -190,22 +206,6 @@
     "posted_weekday": "Donnerstag",
     "posted_hour": "17 Uhr",
     "like_count": 3,
-    "comments_count": 0,
-    "is_video": true
-  },
-  {
-    "id": "18403348189207612",
-    "media_type": "VIDEO",
-    "media_product_type": "REELS",
-    "image": "/assets/images/instagram/18403348189207612.jpg",
-    "permalink": "https://www.instagram.com/reel/DgHQuMCN2T_/",
-    "caption": "",
-    "caption_preview": "",
-    "hashtags": [],
-    "timestamp": "2026-11-24T06:00:31+0000",
-    "posted_weekday": "Dienstag",
-    "posted_hour": "07 Uhr",
-    "like_count": 5,
     "comments_count": 0,
     "is_video": true
   }
