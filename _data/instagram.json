@@ -1,5 +1,21 @@
 [
   {
+    "id": "18393724384234126",
+    "media_type": "VIDEO",
+    "media_product_type": "REELS",
+    "image": "/assets/images/instagram/18393724384234126.jpg",
+    "permalink": "https://www.instagram.com/reel/Dhlpp7iBl1q/",
+    "caption": "",
+    "caption_preview": "",
+    "hashtags": [],
+    "timestamp": "2026-12-30T21:46:59+0000",
+    "posted_weekday": "Mittwoch",
+    "posted_hour": "22 Uhr",
+    "like_count": 2,
+    "comments_count": 0,
+    "is_video": true
+  },
+  {
     "id": "17933649051186058",
     "media_type": "VIDEO",
     "media_product_type": "REELS",
@@ -43,7 +59,7 @@
     "timestamp": "2026-12-24T07:33:14+0000",
     "posted_weekday": "Donnerstag",
     "posted_hour": "08 Uhr",
-    "like_count": 33,
+    "like_count": 34,
     "comments_count": 2,
     "is_video": true
   },
@@ -195,22 +211,6 @@
     "posted_weekday": "Samstag",
     "posted_hour": "13 Uhr",
     "like_count": 5,
-    "comments_count": 0,
-    "is_video": true
-  },
-  {
-    "id": "17968823487085774",
-    "media_type": "VIDEO",
-    "media_product_type": "REELS",
-    "image": "/assets/images/instagram/17968823487085774.jpg",
-    "permalink": "https://www.instagram.com/reel/DghSCelt4x5/",
-    "caption": "lerne du, damit dein Hund lernen kann…",
-    "caption_preview": "lerne du, damit dein Hund lernen kann…",
-    "hashtags": [],
-    "timestamp": "2026-12-04T08:32:14+0000",
-    "posted_weekday": "Freitag",
-    "posted_hour": "09 Uhr",
-    "like_count": 4,
     "comments_count": 0,
     "is_video": true
   }
