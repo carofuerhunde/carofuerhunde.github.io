@@ -1,5 +1,21 @@
 [
   {
+    "id": "18666710023046043",
+    "media_type": "VIDEO",
+    "media_product_type": "REELS",
+    "image": "/assets/images/instagram/18666710023046043.jpg",
+    "permalink": "https://www.instagram.com/reel/DhpTfh_B3Dc/",
+    "caption": "",
+    "caption_preview": "",
+    "hashtags": [],
+    "timestamp": "2027-01-01T07:50:02+0000",
+    "posted_weekday": "Freitag",
+    "posted_hour": "08 Uhr",
+    "like_count": 0,
+    "comments_count": 0,
+    "is_video": true
+  },
+  {
     "id": "18393724384234126",
     "media_type": "VIDEO",
     "media_product_type": "REELS",
@@ -189,28 +205,6 @@
     "posted_weekday": "Samstag",
     "posted_hour": "19 Uhr",
     "like_count": 12,
-    "comments_count": 0,
-    "is_video": true
-  },
-  {
-    "id": "17942130840123078",
-    "media_type": "VIDEO",
-    "media_product_type": "REELS",
-    "image": "/assets/images/instagram/17942130840123078.jpg",
-    "permalink": "https://www.instagram.com/reel/DgkT_lRN38b/",
-    "caption": "Welche Rolle übernimmt die Hundeschule bei der Auswahl des Hundes? \nDie Auswahl ist ein wichtiger erster Schritt auf dem gemeinsamen Weg. Dabei unterstützt die Caro Hundeschule mit fachlichem Wissen, Erfahrung und einem Blick auf die individuellen Eigenschaften und Bedürfnisse des Hundes. Denn nicht jeder Hund ist für diese besondere Aufgabe geeignet. \n\n#CaroHundeschule #PSBAssistenzhund #Assistenzhund #Assistenzhundeausbildung #Hundetraining MenschHundTeam Hundewissen DamitAllesWiederCaroWird",
-    "caption_preview": "Welche Rolle übernimmt die Hundeschule bei der Auswahl des Hundes? ",
-    "hashtags": [
-      "#CaroHundeschule",
-      "#PSBAssistenzhund",
-      "#Assistenzhund",
-      "#Assistenzhundeausbildung",
-      "#Hundetraining"
-    ],
-    "timestamp": "2026-12-05T12:47:27+0000",
-    "posted_weekday": "Samstag",
-    "posted_hour": "13 Uhr",
-    "like_count": 5,
     "comments_count": 0,
     "is_video": true
   }
